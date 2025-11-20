@@ -1,0 +1,379 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\userhome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\userhome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\viewproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\viewproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\viewproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\viewproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\pricedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\pricedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\prediction.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\prediction.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|c:\\project\\crop\\crop prediction kar\\cropprediction_updated_project_to_run\\cropprediction\\prediction.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\prediction.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\userhome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\userhome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\pricedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\pricedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\upload.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\upload.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\upload.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\upload.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\sales\\managebook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\sales\\managebook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\prediction.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\prediction.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\sales\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\sales\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\sales\\addproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\sales\\addproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\cropprediction\\sales\\managebook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5130258F-8ADE-4FBB-8DCD-CC8E376B0A0D}|CropPrediction\\CropPrediction.csproj|solutionrelative:cropprediction\\sales\\managebook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ViewProduct.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\ViewProduct.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\ViewProduct.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\ViewProduct.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\ViewProduct.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-04T05:11:24.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PriceDetails.aspx",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\PriceDetails.aspx",
+              "RelativeDocumentMoniker": "CropPrediction\\PriceDetails.aspx",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\PriceDetails.aspx",
+              "RelativeToolTip": "CropPrediction\\PriceDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-09T06:27:50.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "prediction.aspx",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\prediction.aspx",
+              "RelativeDocumentMoniker": "CropPrediction\\prediction.aspx",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\prediction.aspx",
+              "RelativeToolTip": "CropPrediction\\prediction.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-02T13:27:03.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "prediction.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\prediction.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\prediction.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\prediction.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\prediction.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T14:49:50.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Userhome.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Userhome.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\Userhome.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Userhome.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\Userhome.aspx.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAYwNgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-04T05:11:24.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ViewProduct.aspx",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\ViewProduct.aspx",
+              "RelativeDocumentMoniker": "CropPrediction\\ViewProduct.aspx",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\ViewProduct.aspx",
+              "RelativeToolTip": "CropPrediction\\ViewProduct.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-04T05:11:24.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Userhome.aspx",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Userhome.aspx",
+              "RelativeDocumentMoniker": "CropPrediction\\Userhome.aspx",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Userhome.aspx",
+              "RelativeToolTip": "CropPrediction\\Userhome.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-04T05:11:24.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "login.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\login.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\login.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\login.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\login.aspx.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-04T05:11:24.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "login.aspx",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\login.aspx",
+              "RelativeDocumentMoniker": "CropPrediction\\login.aspx",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\login.aspx",
+              "RelativeToolTip": "CropPrediction\\login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-04T05:11:24.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "register.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\register.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\register.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\register.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\register.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T06:08:31.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "register.aspx",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\register.aspx",
+              "RelativeDocumentMoniker": "CropPrediction\\register.aspx",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\register.aspx",
+              "RelativeToolTip": "CropPrediction\\register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-07-04T05:11:24.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "index.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\index.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\index.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\index.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\index.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T06:03:15.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "index.aspx",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\index.aspx",
+              "RelativeDocumentMoniker": "CropPrediction\\index.aspx",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\index.aspx",
+              "RelativeToolTip": "CropPrediction\\index.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-09T06:03:14.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Web.config",
+              "RelativeDocumentMoniker": "CropPrediction\\Web.config",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Web.config",
+              "RelativeToolTip": "CropPrediction\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-07-04T05:44:36.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PriceDetails.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\PriceDetails.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\PriceDetails.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\PriceDetails.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\PriceDetails.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T14:43:51.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Upload.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Upload.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\Upload.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Upload.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\Upload.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T12:00:11.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ManageBook.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Sales\\ManageBook.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\Sales\\ManageBook.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Sales\\ManageBook.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\Sales\\ManageBook.aspx.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAawCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T14:20:32.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Upload.aspx",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Upload.aspx",
+              "RelativeDocumentMoniker": "CropPrediction\\Upload.aspx",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Upload.aspx",
+              "RelativeToolTip": "CropPrediction\\Upload.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-04T14:00:34.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "prediction.aspx.designer.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\prediction.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\prediction.aspx.designer.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\prediction.aspx.designer.cs",
+              "RelativeToolTip": "CropPrediction\\prediction.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T16:15:15.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "index.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Sales\\index.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\Sales\\index.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Sales\\index.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\Sales\\index.aspx.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwB4AAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-07-04T05:11:24.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddProduct.aspx.cs",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Sales\\AddProduct.aspx.cs",
+              "RelativeDocumentMoniker": "CropPrediction\\Sales\\AddProduct.aspx.cs",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Sales\\AddProduct.aspx.cs",
+              "RelativeToolTip": "CropPrediction\\Sales\\AddProduct.aspx.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAYwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-07-04T05:11:24.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ManageBook.aspx",
+              "DocumentMoniker": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Sales\\ManageBook.aspx",
+              "RelativeDocumentMoniker": "CropPrediction\\Sales\\ManageBook.aspx",
+              "ToolTip": "C:\\project\\crop\\Crop Prediction Kar\\CropPrediction_updated_project_to_run\\CropPrediction\\Sales\\ManageBook.aspx",
+              "RelativeToolTip": "CropPrediction\\Sales\\ManageBook.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-07-04T05:11:24.858Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
